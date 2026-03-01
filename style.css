@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f5f6fa;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: #2f3640;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 1rem;
+  color: #dcdde1;
+}
+
+section {
+  padding: 50px 10%;
+}
+
+h2 {
+  color: #273c75;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #273c75;
+  display: inline-block;
+}
+
+.skills ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills li {
+  background: #40739e;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.project-card h3 {
+  color: #192a56;
+}
+
+.contact a {
+  display: inline-block;
+  margin-right: 15px;
+  text-decoration: none;
+  color: #273c75;
+  font-weight: bold;
+}
+
+footer {
+  background: #2f3640;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 20px;
+}
+
+/* Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-in-out;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
